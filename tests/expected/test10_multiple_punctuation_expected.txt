@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test10_multiple_punctuation.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 43
+Characters (no spaces): 36
+Alphabetic Words: 7
+Numeric Tokens: 1 (100)
+Sentences: 4
+Avg. Sentence Length: 1.75 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 8
+Flesch Reading Ease: 108.37 / 100 (Very Easy)
+Flesch-Kincaid Grade: -1.42
+Unique Words: 7
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: came (1), people (1), real (1), wow (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)

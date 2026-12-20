@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test02_abbreviations.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 85
+Characters (no spaces): 71
+Alphabetic Words: 15
+Numeric Tokens: 0
+Sentences: 2
+Avg. Sentence Length: 7.50 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 21
+Flesch Reading Ease: 80.78 / 100 (Easy)
+Flesch-Kincaid Grade: 3.86
+Unique Words: 15
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: brown (1), discussed (1), e.g (1), green (1), i.e (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)

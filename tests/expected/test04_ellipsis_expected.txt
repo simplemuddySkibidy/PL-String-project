@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test04_ellipsis.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 36
+Characters (no spaces): 30
+Alphabetic Words: 7
+Numeric Tokens: 0
+Sentences: 2
+Avg. Sentence Length: 3.50 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 7
+Flesch Reading Ease: 118.68 / 100 (Very Easy)
+Flesch-Kincaid Grade: -2.42
+Unique Words: 7
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: maybe (1), sure (1), well (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test11_hardly_and_mixed.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 49
+Characters (no spaces): 40
+Alphabetic Words: 10
+Numeric Tokens: 0
+Sentences: 2
+Avg. Sentence Length: 5.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 13
+Flesch Reading Ease: 91.78 / 100 (Very Easy)
+Flesch-Kincaid Grade: 1.70
+Unique Words: 10
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: bad (1), good (1), hardly (1), nobody (1), plan (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "hardly sad" (+1, negated)
+Negative Signals: "bad" (-1), "not good" (-1, negated)
+Net Sentiment Score: -1 (NEGATIVE)

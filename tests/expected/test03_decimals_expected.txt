@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test03_decimals.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 58
+Characters (no spaces): 47
+Alphabetic Words: 10
+Numeric Tokens: 2 (2.5, 3.75)
+Sentences: 2
+Avg. Sentence Length: 5.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 12
+Flesch Reading Ease: 100.24 / 100 (Very Easy)
+Flesch-Kincaid Grade: 0.52
+Unique Words: 9
+Vocabulary Richness (TTR): 90.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: dollars (1), euros (1), fell (1), price (1), rose (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test05_negation.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 53
+Characters (no spaces): 42
+Alphabetic Words: 12
+Numeric Tokens: 0
+Sentences: 3
+Avg. Sentence Length: 4.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 14
+Flesch Reading Ease: 104.08 / 100 (Very Easy)
+Flesch-Kincaid Grade: -0.26
+Unique Words: 11
+Vocabulary Richness (TTR): 91.67%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: bad (1), good (1), happy (1), movie (1), never (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "never bad" (+1, negated), "happy" (+1)
+Negative Signals: "not good" (-1, negated)
+Net Sentiment Score: +1 (POSITIVE)

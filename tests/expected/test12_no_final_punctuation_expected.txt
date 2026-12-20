@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test12_no_final_punctuation.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 43
+Characters (no spaces): 35
+Alphabetic Words: 9
+Numeric Tokens: 0
+Sentences: 2
+Avg. Sentence Length: 4.50 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 10
+Flesch Reading Ease: 108.27 / 100 (Very Easy)
+Flesch-Kincaid Grade: -0.72
+Unique Words: 9
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: cats (1), dogs (1), lot (1), outside (1), play (1)
+Top 2-Grams: None
+Top 3-Grams: None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)

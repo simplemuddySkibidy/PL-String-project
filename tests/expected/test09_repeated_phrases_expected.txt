@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test09_repeated_phrases.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces): 61
+Characters (no spaces): 48
+Alphabetic Words: 14
+Numeric Tokens: 0
+Sentences: 3
+Avg. Sentence Length: 4.67 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables: 15
+Flesch Reading Ease: 111.46 / 100 (Very Easy)
+Flesch-Kincaid Grade: -1.13
+Unique Words: 7
+Vocabulary Richness (TTR): 50.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words: car (3), red (3), fast (1), old (1), stopped (1)
+Top 2-Grams: "red car" (3), "the red" (3), "car is" (2)
+Top 3-Grams: "the red car" (3), "red car is" (2)
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: +0 (NEUTRAL)
