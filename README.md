@@ -3,8 +3,8 @@
 > A console Java program that analyzes a text file: sentences, words, syllables, readability scores, vocabulary richness, keywords, phrases, and sentiment (with negation handling).
 
 ## Links
-- **Presentation:** _paste link here_
-- **Video demo (20 min):** _paste link here_
+- **Presentation:** https://drive.google.com/file/d/1hpgaOT7diCwVMpVc90LhItG9jKx6cQup/view?usp=sharing
+- **Video demo (20 min):** https://drive.google.com/file/d/1_vhXEBdnOyoe2YJWUPZMS-9KV1QOR0Vz/view?usp=sharing
 
 ## Overview
 
